@@ -1,0 +1,16 @@
+{
+    "appid": "steam_3456660",
+    "game_name": "PAYDAY: Aces High",
+    "author_name": "vr-commiter",
+    "desc": "PAYDAY: Aces High TrueGear Suit Driver",
+    "website": "https://github.com/vr-commiter/PAYDAYAcesHigh",
+    "version_list": [
+        {
+            "date_updated": "",
+            "download_link": "https://github.com/vr-commiter/PAYDAYAcesHigh/releases/download/v0.1.0-beta/96409007045f82953845ff29045cf23f.zip",
+            "md5_value": "96409007045f82953845ff29045cf23f",
+            "version": "v0.1.0-beta",
+            "status": "beta"
+        }
+    ]
+}

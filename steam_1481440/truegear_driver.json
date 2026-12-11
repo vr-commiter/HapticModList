@@ -1,0 +1,16 @@
+{
+    "appid": "steam_1481440",
+    "game_name": "Guardians Frontline",
+    "author_name": "vr-commiter",
+    "desc": "Guardians Frontline TrueGear Suit Driver",
+    "website": "https://github.com/vr-commiter/Guardians-Frontline",
+    "version_list": [
+        {
+            "date_updated": "",
+            "download_link": "https://github.com/vr-commiter/Guardians-Frontline/releases/download/v0.1.0-beta/fd77509ed0c7ed39810bec44ee3d4b6a.zip",
+            "md5_value": "fd77509ed0c7ed39810bec44ee3d4b6a",
+            "version": "v0.1.0-beta",
+            "status": "beta"
+        }
+    ]
+}

@@ -1,0 +1,16 @@
+{
+    "appid": "steam_1659040",
+    "game_name": "HITMAN World of Assassination",
+    "author_name": "vr-commiter",
+    "desc": "HITMAN World of Assassination TrueGear Suit Driver",
+    "website": "https://github.com/vr-commiter/HITMANWorldofAssassination",
+    "version_list": [
+        {
+            "date_updated": "",
+            "download_link": "https://github.com/vr-commiter/HITMANWorldofAssassination/releases/download/v0.1.0-beta/20ad5d591a9e9586d94df393f7da3ed7.zip",
+            "md5_value": "20ad5d591a9e9586d94df393f7da3ed7",
+            "version": "v0.1.0-beta",
+            "status": "beta"
+        }
+    ]
+}

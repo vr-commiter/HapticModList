@@ -1,0 +1,11 @@
+{
+    "game_name": "CONVRGENCE",
+    "appid": "steam_2609610",
+    "mods": [
+        {
+            "author_name": "vr-commiter",
+            "file": "truegear_driver.json",
+            "title": "CONVRGENCE TrueGear Suit Driver"
+        }
+    ]
+}

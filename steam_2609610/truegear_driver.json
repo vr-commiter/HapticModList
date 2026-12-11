@@ -1,0 +1,16 @@
+{
+    "appid": "steam_2609610",
+    "game_name": "CONVRGENCE",
+    "author_name": "vr-commiter",
+    "desc": "CONVRGENCE TrueGear Suit Driver",
+    "website": "https://github.com/vr-commiter/CONVRGENCE",
+    "version_list": [
+        {
+            "date_updated": "",
+            "download_link": "https://github.com/vr-commiter/CONVRGENCE/releases/download/v0.1.0-beta/6a18f44d0fef6fe29d14382fa87c6190.zip",
+            "md5_value": "6a18f44d0fef6fe29d14382fa87c6190",
+            "version": "v0.1.0-beta",
+            "status": "beta"
+        }
+    ]
+}

@@ -1,0 +1,16 @@
+{
+    "appid": "steam_2058030",
+    "game_name": "Zombie Army VR",
+    "author_name": "vr-commiter",
+    "desc": "Zombie Army VR TrueGear Suit Driver",
+    "website": "https://github.com/vr-commiter/ZombieArmyVR",
+    "version_list": [
+        {
+            "date_updated": "",
+            "download_link": "https://github.com/vr-commiter/ZombieArmyVR/releases/download/v0.1.0-beta/12b48ceb7ea16daa3bfc4035cd4e594e.zip",
+            "md5_value": "12b48ceb7ea16daa3bfc4035cd4e594e",
+            "version": "v0.1.0-beta",
+            "status": "beta"
+        }
+    ]
+}

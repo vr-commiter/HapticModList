@@ -1,0 +1,11 @@
+{
+    "game_name": "Zombie Army VR",
+    "appid": "steam_2058030",
+    "mods": [
+        {
+            "author_name": "vr-commiter",
+            "file": "truegear_driver.json",
+            "title": "Zombie Army VR TrueGear Suit Driver"
+        }
+    ]
+}

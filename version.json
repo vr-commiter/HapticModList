@@ -738,5 +738,30 @@
         "appid": "steam_3133010",
         "platform": "steam",
         "game_name": "Tiny Flock"
+    },
+    {
+        "appid": "steam_2609610",
+        "platform": "steam",
+        "game_name": "CONVRGENCE"
+    },
+    {
+        "appid": "steam_1481440",
+        "platform": "steam",
+        "game_name": "Guardians Frontline"
+    },
+    {
+        "appid": "steam_2058030",
+        "platform": "steam",
+        "game_name": "Zombie Army VR"
+    },
+    {
+        "appid": "steam_1659040",
+        "platform": "steam",
+        "game_name": "HITMAN World of Assassination"
+    },
+    {
+        "appid": "steam_3456660",
+        "platform": "steam",
+        "game_name": "PAYDAY: Aces High"
     }
 ]

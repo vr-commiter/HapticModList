@@ -1,0 +1,11 @@
+{
+    "game_name": "HITMAN World of Assassination",
+    "appid": "steam_1659040",
+    "mods": [
+        {
+            "author_name": "vr-commiter",
+            "file": "truegear_driver.json",
+            "title": "HITMAN World of Assassination TrueGear Suit Driver"
+        }
+    ]
+}

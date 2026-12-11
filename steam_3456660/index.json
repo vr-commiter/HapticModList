@@ -1,0 +1,11 @@
+{
+    "game_name": "PAYDAY: Aces High",
+    "appid": "steam_3456660",
+    "mods": [
+        {
+            "author_name": "vr-commiter",
+            "file": "truegear_driver.json",
+            "title": "PAYDAY: Aces High TrueGear Suit Driver"
+        }
+    ]
+}

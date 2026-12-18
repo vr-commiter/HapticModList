@@ -1,0 +1,16 @@
+{
+    "appid": "steam_2879840",
+    "game_name": "Escape Simulator 2",
+    "author_name": "vr-commiter",
+    "desc": "Escape Simulator 2 TrueGear Suit Driver",
+    "website": "https://github.com/vr-commiter/EscapeSimulator2",
+    "version_list": [
+        {
+            "date_updated": "",
+            "download_link": "https://github.com/vr-commiter/EscapeSimulator2/releases/download/v0.1.0-beta/399a2545f8b058b410795aa2f01791b2.zip",
+            "md5_value": "399a2545f8b058b410795aa2f01791b2",
+            "version": "v0.1.0-beta",
+            "status": "beta"
+        }
+    ]
+}

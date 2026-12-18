@@ -1,0 +1,11 @@
+{
+    "game_name": "Escape Simulator 2",
+    "appid": "steam_2879840",
+    "mods": [
+        {
+            "author_name": "vr-commiter",
+            "file": "truegear_driver.json",
+            "title": "Escape Simulator 2 TrueGear Suit Driver"
+        }
+    ]
+}

@@ -1,0 +1,16 @@
+{
+    "appid": "steam_1331510",
+    "game_name": "Battle Talent",
+    "author_name": "vr-commiter",
+    "desc": "Battle Talent TrueGear Suit Driver",
+    "website": "https://github.com/vr-commiter/BattleTalent",
+    "version_list": [
+        {
+            "date_updated": "",
+            "download_link": "https://github.com/vr-commiter/BattleTalent/releases/download/v0.1.0-beta/55791e9a61035062d7cf51027779e08a.zip",
+            "md5_value": "55791e9a61035062d7cf51027779e08a",
+            "version": "v0.1.0-beta",
+            "status": "beta"
+        }
+    ]
+}

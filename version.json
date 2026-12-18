@@ -763,5 +763,15 @@
         "appid": "steam_3456660",
         "platform": "steam",
         "game_name": "PAYDAY: Aces High"
+    },
+    {
+        "appid": "steam_1331510",
+        "platform": "steam",
+        "game_name": "Battle Talent"
+    },
+    {
+        "appid": "steam_2879840",
+        "platform": "steam",
+        "game_name": "Escape Simulator 2"
     }
 ]
